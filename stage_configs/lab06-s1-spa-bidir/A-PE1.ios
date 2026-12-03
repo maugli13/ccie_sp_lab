@@ -1,0 +1,5 @@
+ip pim bidir-enable
+!
+access-list 21 permit 239.2.0.0 0.0.255.255
+!
+ip pim rp-address 10.1.0.118 21 bidir
